@@ -40,4 +40,5 @@ android.applicationVariants.all{ variant ->
     }
 }
 ```
+At this point, you have to add [AndroidStringObfuscator.jar](https://github.com/efraespada/AndroidStringObfuscator/raw/master/sample/AndroidStringObfuscator.jar) to the app module.
 
