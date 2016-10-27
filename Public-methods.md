@@ -1,4 +1,3 @@
-Welcome to the AndroidStringObfuscator wiki!
 
 ### getString (Context, int)
 Returns the decrypted string from the given String reference
