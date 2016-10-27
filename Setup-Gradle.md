@@ -12,7 +12,7 @@ dependencies {
 }
 ``` 
 
-Now you can get encrypted strings by calling `AndroidStringObfuscator.simulateString(context, R.string.hello_world)`, but we don't want to encrypt every string one by one, we want to speed up that task.
+Now you can get encrypted strings by calling `AndroidStringObfuscator.simulateString(context, R.string.hello_world)`, but we don't want to encrypt every string one by one, we want to speed up that task. So let's add these lines to our gradle file:
 
 ```groovy
 android.applicationVariants.all{ variant ->
