@@ -18,3 +18,5 @@ Returns the SHA1 fingerprint of your current **Build Variant** config (debug or 
 String SHA1 = AndroidStringObfuscator.getCertificateSHA1Fingerprint(context);
 ```
 Please, be careful using a valid SHA1. Most common errors came from wrong fingerprints.
+
+
