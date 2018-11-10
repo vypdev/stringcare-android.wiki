@@ -6,7 +6,7 @@
 
 #### [- Library Implementation](https://github.com/StringCare/AndroidLibrary/wiki/Library-Implementation)
 
-#### Library Usage
+#### [- Library Usage](https://github.com/StringCare/AndroidLibrary/wiki/Library-Usage)
 
 #### Publish APK
 
