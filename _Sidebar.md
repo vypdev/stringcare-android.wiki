@@ -2,6 +2,8 @@
 
 #### [What is StringCare](https://github.com/StringCare/AndroidLibrary/wiki/What-is-StringCare)
 
+#### [Wiki Plugin](https://github.com/StringCare/GradlePlugin/wiki)
+
 #### [Library Implementation](https://github.com/StringCare/AndroidLibrary/wiki/Library-Implementation)
 
 #### [Library Usage](https://github.com/StringCare/AndroidLibrary/wiki/Library-Usage)
