@@ -4,7 +4,7 @@
 
 #### [- What is StringCare](https://github.com/StringCare/AndroidLibrary/wiki/What-is-StringCare)
 
-#### Library Implementation
+#### [- Library Implementation](https://github.com/StringCare/AndroidLibrary/wiki/Library-Implementation)
 
 #### Library Usage
 
