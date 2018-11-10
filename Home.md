@@ -8,7 +8,7 @@
 
 #### [- Library Usage](https://github.com/StringCare/AndroidLibrary/wiki/Library-Usage)
 
-#### Publish APK
+#### [- Publish APK](https://github.com/StringCare/AndroidLibrary/wiki/Publish-APK)
 
 #### Limitations
 
