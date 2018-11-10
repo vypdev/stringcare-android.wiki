@@ -10,6 +10,6 @@
 
 #### [- Publish APK](https://github.com/StringCare/AndroidLibrary/wiki/Publish-APK)
 
-#### Limitations
+#### [- Limitations](https://github.com/StringCare/AndroidLibrary/wiki/Limitations)
 
 #### Collaborate
