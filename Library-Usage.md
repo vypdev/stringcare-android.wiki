@@ -21,7 +21,7 @@ StringCare can be used for obfuscating data programmatically:
 ```java
 String encryptedValue = SC.encryptString(string_var);
 ```
-And read original string where you want:
+And read the original string where you want:
 ```java
 String value = SC.decryptString(encryptedValue);
 ```
