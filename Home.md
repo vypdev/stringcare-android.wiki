@@ -2,7 +2,7 @@
 
 <p align="center"><img width="10%" vspace="20" src="https://github.com/StringCare/AndroidLibrary/raw/develop/white.png"></p>
 
-#### What is StringCare
+#### [- What is StringCare](https://github.com/StringCare/AndroidLibrary/wiki/What-is-StringCare)
 
 #### Library Implementation
 
