@@ -6,6 +6,7 @@ Supposing this XML file:
     <string name="app_name">StringObfuscator</string>
     <string name="hello" hidden="true">hello world!</string>
     <string name="test_a" hidden="true">%1$s (%2$d)</string>
+    <string name="automatic_decrypt" hidden="true">auto decrypted value</string>
 </resources>
 ```
 > More information in the plugin Wiki
@@ -15,7 +16,11 @@ Use the `getString(int id)` static method for de-obfuscate the strings on code:
 String decrypted = SC.getString(R.string.hello); // hello world!
 String decrypted = SC.getString(R.string.test_a, "hi", 3); // hi (3) 
 ```
-
+You can also de-obfuscate strings directly on layout:
+ ```xml
+<com.stringcare.library.SCTextView android:text="@string/automatic_decrypt"/>
+```
+> Credits to [@Narvelan](https://github.com/Narvelan)
 #### Library obfuscation
 StringCare can be used for obfuscating data programmatically:
 ```java
