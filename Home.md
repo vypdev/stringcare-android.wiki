@@ -1,1 +1,15 @@
-Welcome to the AndroidStringObfuscator wiki!
+<p align="center"><img width="10%" vspace="10" src="https://github.com/StringCare/AndroidLibrary/raw/develop/app/src/main/res/mipmap-xxxhdpi/ic_launcher_round.png"></p>
+
+<p align="center"><img width="10%" vspace="20" src="https://github.com/StringCare/AndroidLibrary/raw/develop/white.png"></p>
+
+#### What is StringCare
+
+#### Library Implementation
+
+#### Library Usage
+
+#### Publish APK
+
+#### Limitations
+
+#### Collaborate
