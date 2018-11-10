@@ -1,5 +1,7 @@
 <p align="center"><img width="10%" vspace="10" src="https://github.com/StringCare/AndroidLibrary/raw/develop/app/src/main/res/mipmap-xxxhdpi/ic_launcher_round.png"></p>
 
+<h3 align="center" style="margin-bottom:30px" vspace="20">StringCare Android Library</h3>
+
 <p align="center"><img width="10%" vspace="20" src="https://github.com/StringCare/AndroidLibrary/raw/develop/white.png"></p>
 
 #### [What is StringCare](https://github.com/StringCare/AndroidLibrary/wiki/What-is-StringCare)
