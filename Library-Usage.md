@@ -9,7 +9,7 @@ Supposing this XML file:
     <string name="automatic_decrypt" hidden="true">auto decrypted value</string>
 </resources>
 ```
-> More information in the plugin Wiki
+> More information in the [plugin's wiki](https://github.com/StringCare/GradlePlugin/wiki)
 
 Use the `getString(int id)` static method for de-obfuscate the strings on code:
 ```java
