@@ -1,9 +1,9 @@
-In any module where you want to work with obfuscated strings, add this lines to the `build.gradle` file:
+In any module where you want to work with obfuscated strings, add these lines to the `build.gradle` file:
 ```groovy
 // root_level/your_module/build.gradle
 
 ext {
-    stringcare_version = '0.9'
+    stringcare_version = '1.2'
 }
 
 repositories {
