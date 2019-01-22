@@ -23,8 +23,8 @@ You can also de-obfuscate strings directly on layout:
  ```xml
 <com.stringcare.library.SCTextView
      android:text="@string/hello"
-     app:html="false"
-     app:visible="false"/>
+     app:html="true"
+     app:visible="true"/>
 ```
 > Credits to [@Narvelan](https://github.com/Narvelan)
 #### Programmatically Obfuscation
