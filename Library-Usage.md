@@ -16,8 +16,8 @@ Supposing this XML file, adding the `hidden` attribute your strings are obfuscat
 
 Use the `deobfuscate(int id)` static method for de-obfuscate the strings on code:
 ```java
-String deobfuscated = SC.deobfuscate(R.string.hello); // Hello Mr O'Callaghan..
-String deobfuscated = SC.deobfuscate(R.string.pattern, "hi", 3); // hi (3) 
+String hello = SC.deobfuscate(R.string.hello); // Hello Mr O'Callaghan..
+String pattern = SC.deobfuscate(R.string.pattern, "hi", 3); // hi (3) 
 ```
 You can also de-obfuscate strings directly on layout:
  ```xml
