@@ -2,5 +2,8 @@ StringCare (`SC`) is a combination of tools that manage strings in your Android 
 
 Here you will find all the documentation about the Android library which works at runtime de-obfuscating strings.
 
+> Check out this [LinkedIn post](https://www.linkedin.com/pulse/android-strings-problem-efra-espada/) where is explained the Android strings problem.
+
 <p align="center"><img width="40%" vspace="10" src="https://github.com/StringCare/AndroidLibrary/raw/develop/StringCareSchema.png"></p>
+
 
