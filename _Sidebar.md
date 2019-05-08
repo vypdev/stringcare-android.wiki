@@ -6,6 +6,8 @@
 
 #### [Usage](https://github.com/StringCare/AndroidLibrary/wiki/Usage)
 
+#### [Configuration](https://github.com/StringCare/AndroidLibrary/wiki/Configuration)
+
 #### [Publish APK](https://github.com/StringCare/AndroidLibrary/wiki/Publish-APK)
 
 #### [Limitations](https://github.com/StringCare/AndroidLibrary/wiki/Limitations)
