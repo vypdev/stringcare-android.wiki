@@ -1,3 +1,5 @@
+[![version][badge]][link]
+
 <p align="center"><img width="10%" vspace="10" src="https://github.com/StringCare/AndroidLibrary/raw/develop/app/src/main/res/mipmap-xxxhdpi/ic_launcher_round.png"></p>
 
 <h3 align="center" style="margin-bottom:30px" vspace="20">StringCare Android Library</h3>
@@ -19,3 +21,6 @@
 #### [Compatibility](https://github.com/StringCare/AndroidLibrary/wiki/Compatibility)
 
 #### [Migrate From 0.x To 1.x](https://github.com/StringCare/AndroidLibrary/wiki/Migrate-From-0.x-To-1.x)
+
+[link]: https://github.com/StringCare/AndroidLibrary
+[badge]: https://img.shields.io/bintray/v/efff/maven/StringCareAndroidPlugin.svg
