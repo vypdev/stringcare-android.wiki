@@ -1,6 +1,6 @@
 
 #### Obfuscating Resources
-Supposing this XML file, adding the `hidden` attribute your strings are obfuscated:
+The plugin will obfuscate all string tags with `hidden="true"` as attribute.
 ```xml
 <resources>
     <string name="app_name">String Obfuscator Sample</string>
@@ -12,14 +12,12 @@ Supposing this XML file, adding the `hidden` attribute your strings are obfuscat
     <string name="pattern" hidden="true">%1$s (%2$d)</string>
 </resources>
 ```
-> More information in the [plugin's wiki](https://github.com/StringCare/GradlePlugin/wiki)
-
-Use the `deobfuscate(int id)` static method for de-obfuscate the strings on code:
+Use the `reveal(int id)` static method to expose obfuscated strings on code:
 ```java
-String hello = SC.deobfuscate(R.string.hello); // Hello Mr O'Callaghan..
-String pattern = SC.deobfuscate(R.string.pattern, "hi", 3); // hi (3) 
+String hello = SC.reveal(R.string.hello); // Hello Mr O'Callaghan..
+String pattern = SC.reveal(R.string.pattern, "hi", 3); // hi (3) 
 ```
-You can also de-obfuscate strings directly on layout:
+You can also expose strings directly on layout:
  ```xml
 <com.stringcare.library.SCTextView
      android:text="@string/hello"
@@ -34,7 +32,7 @@ String obfuscated = SC.obfuscate(string_var);
 ```
 And read the original string where you want:
 ```java
-String deobfuscated = SC.deobfuscate(obfuscated);
+String original = SC.reveal(obfuscated);
 ```
 
 Sample
@@ -48,7 +46,7 @@ int stringId = R.string.hello;
 
 String message = getString(stringId);
 message += " is ";
-message += SC.deobfuscate(stringId);
+message += SC.reveal(stringId);
 
 // programmatically obfuscation
 String mySecret = "lalilulelo";
@@ -56,7 +54,7 @@ String mySecret = "lalilulelo";
 message += "\n\nFor Metal Gear lovers:\n\n\"Snake, the password is " +
     SC.obfuscate(mySecret) +
     "\n\n.. or " +
-    SC.deobfuscate(SC.obfuscate(mySecret)) +
+    SC.reveal(SC.obfuscate(mySecret)) +
     "\"";
 
 ((TextView) findViewById(R.id.example)).setText(message);
