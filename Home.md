@@ -4,18 +4,18 @@
 
 <p align="center"><img width="10%" vspace="20" src="https://github.com/StringCare/AndroidLibrary/raw/develop/white.png"></p>
 
-#### [What is StringCare](https://github.com/StringCare/AndroidLibrary/wiki/What-is-StringCare)
+#### [What Is StringCare](https://github.com/StringCare/AndroidLibrary/wiki/What-is-StringCare)
 
-#### [Library Implementation](https://github.com/StringCare/AndroidLibrary/wiki/Library-Implementation)
+#### [Implementation](https://github.com/StringCare/AndroidLibrary/wiki/Implementation)
 
-#### [Library Usage](https://github.com/StringCare/AndroidLibrary/wiki/Library-Usage)
+#### [Usage](https://github.com/StringCare/AndroidLibrary/wiki/Usage)
+
+#### [Configuration](https://github.com/StringCare/AndroidLibrary/wiki/Configuration)
 
 #### [Publish APK](https://github.com/StringCare/AndroidLibrary/wiki/Publish-APK)
 
 #### [Limitations](https://github.com/StringCare/AndroidLibrary/wiki/Limitations)
 
+#### [Compatibility](https://github.com/StringCare/AndroidLibrary/wiki/Compatibility)
+
 #### [Migrate From 0.x To 1.x](https://github.com/StringCare/AndroidLibrary/wiki/Migrate-From-0.x-To-1.x)
-
-#### [Compatibility](https://github.com/StringCare/GradlePlugin/wiki/Compatibility)
-
-#### [Wiki Plugin](https://github.com/StringCare/GradlePlugin/wiki)
