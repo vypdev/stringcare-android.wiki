@@ -4,7 +4,7 @@
 
 #### [Implementation](https://github.com/StringCare/AndroidLibrary/wiki/Implementation)
 
-#### [Library Usage](https://github.com/StringCare/AndroidLibrary/wiki/Library-Usage)
+#### [Usage](https://github.com/StringCare/AndroidLibrary/wiki/Usage)
 
 #### [Publish APK](https://github.com/StringCare/AndroidLibrary/wiki/Publish-APK)
 
