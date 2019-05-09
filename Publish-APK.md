@@ -13,7 +13,7 @@ Due to StringCare needs the final fingerprint, you must **sign your APK with the
 
 <p align="center"><img width="80%" vspace="10" src="https://developer.android.com/studio/images/publish/appsigning_selfmanagediagram_2x.png"></p>
 
-When the upload key is used, Google resigns the APK with the signing key before publishing it and StringCare won't be able to de-obfuscate the strings.
+When the upload key is used, Google resigns the APK with the signing key before publishing it and StringCare won't be able to reveal the strings.
 
 <p align="center"><img width="80%" vspace="10" src="https://developer.android.com/studio/images/publish/appsigning_googleplayappsigningdiagram_2x.png"></p>
 
