@@ -1,8 +1,14 @@
-> You don't need to read this page if you don't store obfuscated data
+### Changelog
 
-Due to a change on the StringCare logic, the plugin and the library don't work in the same way from 1.x versions than 0.x versions.
+| SC Version | Reveal resource | Reveal value | Obfuscate value | Gradle Version | Logic
+| ------------- | ----------- | ----------- | ----------- | ----------- | ----------- | 
+| 0.x | getString() | decryptString() | encryptString() | 3.x | Java |
+| 1.2 | deobfuscate() | deobfuscate() | obfuscate() | 4.x | C++ |
+| 1.5 | reveal() | reveal() | obfuscate() | 5.x | C++ |
 
-### What is affected?
+From v1.x, the obfuscation output doesn't have the same value from older versions.
+
+### Stored obfuscated data in v0.x
 This change only affects those apps obfuscating and storing data. You can use the deprecated method `SC.decryptString(String value)` for revealing the original data and obfuscate it again with the new method.
 
 ```java
