@@ -42,4 +42,13 @@ protected void onCreate(Bundle savedInstanceState) {
 }
 ```
 
-And that's all folks.
+#### Additional tips
+Android Studio can produce some compile errors If your release `keystore` is not defined. Run this on the Android Studio terminal:
+```bash
+Windows
+gradlew.bat clean buildDebug -i
+```
+```bash
+macOS
+./gradlew clean buildDebug -i
+```
