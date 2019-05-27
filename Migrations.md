@@ -2,16 +2,22 @@
 
 | SC Version | Reveal resource | Reveal value | Obfuscate value | Gradle Version | Logic
 | ------------- | ----------- | ----------- | ----------- | ----------- | ----------- | 
-| 0.x | getString() | decryptString() | encryptString() | 3.x | Java |
-| 1.2 | deobfuscate() | deobfuscate() | obfuscate() | 4.x | C++ |
-| 1.5 | reveal() | reveal() | obfuscate() | 5.x | C++ |
+| 0.x | getString() | decryptString() | encryptString() | 3.x | Java - hex |
+| 1.2 | deobfuscate() | deobfuscate() | obfuscate() | 4.x | C++ - hex |
+| 1.5 | reveal() | reveal() | obfuscate() | 5.x | C++ - hex |
+| 1.6 | reveal() | reveal() | obfuscate() | 5.x | C++ - hex |
+| 2.1 | reveal()* | reveal()* | obfuscate()* | 5.x | C++ - byte[] |
 
-From v1.x, the obfuscation output doesn't have the same value from older versions.
+> * Since `v2.1`, SC methods offers an enum Version for using different logics.
 
-### Stored obfuscated data in v0.x
-This change only affects those apps obfuscating and storing data. You can use the deprecated method `SC.decryptString(String value)` for revealing the original data and obfuscate it again with the new method.
+Every change in SC logic causes different obfuscation outputs. It affects your older stored obfuscated data with v0.x and v1.x.
+
+### Update your stored obfuscated data
+You can update every string stored with an older SC logic.
 
 ```java
-String original = SC.decryptString(v0_obfuscated_string); // v0.x methods are deprecated
-String v1_obfuscated_string = SC.obfuscate(original)
+String originalA = SC.reveal(obfuscated_stored_string_a, Version.V0)
+String originalB = SC.reveal(obfuscated_stored_string_b, Version.V1)
+String updatedA = SC.obfuscate(originalA)
+String updatedB = SC.obfuscate(originalB)
 ```
