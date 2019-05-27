@@ -6,7 +6,7 @@ If you are using variants, It's recommended to check out the [configuration page
 Add these lines in the build file in the project's root-level:
 ```groovy
 buildscript {
-    ext.stringcare_version = '2.1'
+    ext.stringcare_version = '1.6'
     repositories {
         jcenter()
     }
