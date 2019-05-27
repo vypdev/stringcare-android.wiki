@@ -22,3 +22,13 @@ With the new-line char, `obfuscated` and `normal` string keys return the same:
     <string name="normal">Hello there.\nGeneral Kenobi!</string>
 </resources>
 ```
+
+### Multiple Attributes
+The `hidden` attribute must be placed in the last position of the string definition.
+```xml
+<resources>
+    <string name="obfuscated_not_working" hidden="true" translatable="true">Hello there. General Kenobi!</string>
+    <string name="obfuscated_working" translatable="true" hidden="true">Hello there. General Kenobi!</string>
+</resources>
+```
+When the plugin obfuscates string values, all the `hidden` attributes are removed.
