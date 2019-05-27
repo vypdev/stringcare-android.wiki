@@ -47,7 +47,9 @@ String original = getString(R.string.snake2);
 String message = hidden;
 message += "\n\n";
 message += original;
-message += "\n\n " + (SC.reveal(R.string.snake).equals(original) ? "are the same 👍 " : "not the same 👎 ");
+message += "\n\n ";
+message += (SC.reveal(R.string.snake).equals(original) ?
+   "are the same 👍 " : "not the same 👎 ");
 
 
 ((TextView) findViewById(R.id.example)).setText(message);
