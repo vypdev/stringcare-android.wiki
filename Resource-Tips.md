@@ -23,7 +23,7 @@ With the new-line char, `obfuscated` and `normal` string keys return the same:
 </resources>
 ```
 
-### Multiple Attributes
+### Multiple Attributes [issue]
 The `hidden` attribute must be placed in the last position of the string definition.
 ```xml
 <resources>
@@ -32,3 +32,4 @@ The `hidden` attribute must be placed in the last position of the string definit
 </resources>
 ```
 When the plugin obfuscates string values, all the `hidden` attributes are removed.
+> This issue will be fixed asap
