@@ -5,11 +5,12 @@ The plugin will obfuscate all string tags with `hidden="true"` as attribute.
 <resources>
     <string name="app_name">String Obfuscator Sample</string>
     <string name="hello" hidden="true">
-        <br><b>Hello <i>Mr O'Callaghan</i></b>
-        <br>No, I'm talking with my father.
-        <br>Yes yes, but <strong>take it easy</strong>.<br>
+        <br><i>Hello there</i>
+        <br>General <strong>Kenobi</strong>.<br>
     </string>
-    <string name="pattern" hidden="true">%1$s (%2$d)</string>
+    <string name="test_a" hidden="true">%1$s (%2$d)</string>
+    <string name="snake" hidden="true">\n\nla-li-lu-le-lo\n\n🐍😄🍉</string>
+    <string name="snake2">\n\nla-li-lu-le-lo\n\n🐍😄🍉</string>
 </resources>
 ```
 Use the `reveal(int id)` static method to expose obfuscated strings on code:
@@ -41,23 +42,15 @@ Sample
 ```java
 SC.init(getApplicationContext());
 
-// obfuscated resource
-int stringId = R.string.hello;
+String hidden = getString(R.string.snake);
+String original = getString(R.string.snake2);
+String message = hidden;
+message += "\n\n";
+message += original;
+message += "\n\n " + (SC.reveal(R.string.snake).equals(original) ? "are the same 👍 " : "not the same 👎 ");
 
-String message = getString(stringId);
-message += " is ";
-message += SC.reveal(stringId);
-
-// programmatically obfuscation
-String mySecret = "lalilulelo";
-
-message += "\n\nFor Metal Gear lovers:\n\n\"Snake, the password is " +
-    SC.obfuscate(mySecret) +
-    "\n\n.. or " +
-    SC.reveal(SC.obfuscate(mySecret)) +
-    "\"";
 
 ((TextView) findViewById(R.id.example)).setText(message);
 ```
 
-<p align="center"><img width="40%" vspace="20" src="https://raw.githubusercontent.com/efraespada/AndroidStringObfuscator/master/sample.png"></p>
+<p align="center"><img width="40%" vspace="20" src="https://raw.githubusercontent.com/efraespada/AndroidStringObfuscator/develop/sample.png"></p>
