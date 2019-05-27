@@ -8,7 +8,7 @@
 | 1.6 | reveal() | reveal() | obfuscate() | 5.x | C++ - hex |
 | 2.2 | reveal()* | reveal()* | obfuscate()* | 5.x | C++ - byte[] |
 
-> * Since `v2.x`, SC methods offers an enum Version for using different logics.
+> * Since `v2.x`, SC methods offer an enum Version for using different logics.
 
 Every change in SC logic causes different obfuscation outputs. It affects your older stored obfuscated data with v0.x and v1.x.
 
