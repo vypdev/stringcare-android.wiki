@@ -22,5 +22,7 @@
 
 #### [Migrations](https://github.com/StringCare/AndroidLibrary/wiki/Migrations)
 
+#### [Resource Tips](https://github.com/StringCare/AndroidLibrary/wiki/Resource-Tips)
+
 [link]: https://github.com/StringCare/AndroidLibrary
 [badge]: https://img.shields.io/bintray/v/efff/maven/StringCareAndroidPlugin.svg
