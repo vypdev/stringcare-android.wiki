@@ -15,3 +15,5 @@
 #### [Compatibility](https://github.com/StringCare/AndroidLibrary/wiki/Compatibility)
 
 #### [Migrations](https://github.com/StringCare/AndroidLibrary/wiki/Migrations)
+
+#### [Resource Tips](https://github.com/StringCare/AndroidLibrary/wiki/Resource-Tips)
