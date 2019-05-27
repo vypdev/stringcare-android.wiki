@@ -12,7 +12,7 @@ buildscript {
     }
     dependencies {
         classpath "com.stringcare:plugin:$stringcare_version"
-        classpath "com.android.tools.build:gradle:3.4.0"
+        classpath "com.android.tools.build:gradle:3.4.1"
     }
 }
 
