@@ -6,7 +6,7 @@ If you are using variants, It's recommended to check out the [configuration page
 Add these lines in the build file in the project's root-level:
 ```groovy
 buildscript {
-    ext.stringcare_version = '2.2'
+    ext.stringcare_version = '3.0'
     repositories {
         jcenter()
     }
@@ -21,8 +21,11 @@ apply plugin: StringCare
 ### Library
 The library reveals the obfuscated string resources previously by the plugin. Add this line in the build file of any module where you want to reveal obfuscated strings:
 ```groovy
-repositories {
-    jcenter()
+android {
+    compileOptions {
+        sourceCompatibility 1.8
+        targetCompatibility 1.8
+    }
 } 
  
 dependencies {
@@ -39,6 +42,13 @@ The library needs the global application's `context`:
 protected void onCreate(Bundle savedInstanceState) {
     super.onCreate(savedInstanceState);
     SC.init(getApplicationContext());
+}
+```
+Kotlin implementation allows not to have a `Context` instance, avoiding possible `memory leaks`:
+```kotlin
+override fun onCreate(savedInstanceState: Bundle?) {
+    super.onCreate(savedInstanceState)
+    SC.init { applicationContext }
 }
 ```
 
