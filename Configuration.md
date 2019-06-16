@@ -7,6 +7,9 @@ With this schema and no configuration defined, only two files will be encrypted 
 <p align="center"><img width="70%" vspace="20" src="https://github.com/StringCare/AndroidPlugin/raw/master/images/no_config.png"></p>
 
 StringCare allows adding more resource folders and string file names to find strings to hide.
+
+### Additional Resource Folders
+On root-level `build.gradle` file: 
 ```groovy
 apply plugin: StringCare
 stringcare {
@@ -21,7 +24,34 @@ stringcare {
     }
 }
 ```
-Enable debug logs if needed:
+Module `build.gradle` files:
+```groovy
+// app build.gradle
+android {
+    sourceSets {
+        main.res.srcDirs = ['src/main/res', 'src/other_variant_source/res']
+    }
+}
+```
+```groovy
+// library build.gradle
+android {
+    sourceSets {
+        main.res.srcDirs = ['src/other_folder/res']
+    }
+}
+```
+### Main Module
+On root-level `build.gradle` file: 
+> The default value is `app`
+```groovy
+apply plugin: StringCare
+stringcare {
+    main_module "base"
+}
+```
+### Debug Logs
+On root-level `build.gradle` file: 
 ```groovy
 apply plugin: StringCare
 stringcare {
