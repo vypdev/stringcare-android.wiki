@@ -7,6 +7,7 @@
 | 1.5 | reveal() | reveal() | obfuscate() | 5.x | C++ - hex |
 | 1.6 | reveal() | reveal() | obfuscate() | 5.x | C++ - hex |
 | 2.2 | reveal()* | reveal()* | obfuscate()* | 5.x | C++ - byte[] |
+| 3.0 | reveal()* | reveal()* | obfuscate()* | 5.x | C++ - byte[] |
 
 > * Since `v2.x`, SC methods offer an enum Version for using different logics.
 
