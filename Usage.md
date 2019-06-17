@@ -86,14 +86,14 @@ World
 For printing directy on layout:
 ```xml
 <com.stringcare.library.SCTextView
-     android:text="@string/hello"
+     android:text="@string/hello_world_c"
      app:androidTreatment="false"
      app:visible="true"/>
 ```
 For use on code:
 ```java
 // SC.reveal(int resId, boolean androidTreatment)
-SC.reveal(R.string.hello, false);
+SC.reveal(R.string. hello_world_c, false);
 ```
 ### Java Sample
 ```java
