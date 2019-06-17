@@ -9,9 +9,8 @@
 | 2.2 | reveal()* | reveal()* | obfuscate()* | 5.x | C++ - byte[] |
 | 3.0 | reveal()* | reveal()* | obfuscate()* | 5.x | C++ - byte[] |
 
-> * Since `v2.x`, SC methods offer an enum Version for using different logics.
 
-Every change in SC logic causes different obfuscation outputs. It affects your older stored obfuscated data with v0.x and v1.x.
+Every change in SC logic causes different obfuscation outputs. It affects your older stored obfuscated data with `v0.x`, `v1.x` and `v2.x`.
 
 ### Update your stored obfuscated data
 You can update every string stored with an older SC logic.
@@ -19,6 +18,8 @@ You can update every string stored with an older SC logic.
 ```java
 String originalA = SC.reveal(obfuscated_stored_string_a, Version.V0)
 String originalB = SC.reveal(obfuscated_stored_string_b, Version.V1)
+String originalC = SC.reveal(obfuscated_stored_string_c, Version.V2)
 String updatedA = SC.obfuscate(originalA)
 String updatedB = SC.obfuscate(originalB)
+String updatedC = SC.obfuscate(originalC)
 ```
