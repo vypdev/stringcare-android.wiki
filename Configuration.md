@@ -15,11 +15,11 @@ apply plugin: StringCare
 stringcare {
     modules {
         app {
-            stringFiles = ['strings.xml',"more_strings.xml"]
-            srcFolders = ['src/main', "src/other_variant_source"]
+            stringFiles = ["strings.xml","more_strings.xml"]
+            srcFolders = ["src${File.separator}main", "src${File.separator}other_variant_source"]
         }
         library {
-            srcFolders = ['src/other_folder/main']
+            srcFolders = ['src${File.separator}other_folder${File.separator}main']
         }
     }
 }
