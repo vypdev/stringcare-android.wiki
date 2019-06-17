@@ -24,5 +24,7 @@
 
 #### [Resource Tips](https://github.com/StringCare/AndroidLibrary/wiki/Resource-Tips)
 
+<p align="center"><img width="40%" vspace="20" src="https://raw.githubusercontent.com/efraespada/AndroidStringObfuscator/develop/sample.png"> <img width="40%" vspace="20" src="https://raw.githubusercontent.com/efraespada/AndroidStringObfuscator/develop/sample2.png"></p>
+
 [link]: https://github.com/StringCare/AndroidLibrary
 [badge]: https://img.shields.io/bintray/v/efff/maven/StringCareAndroidPlugin.svg
