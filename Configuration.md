@@ -16,10 +16,10 @@ stringcare {
     modules {
         app {
             stringFiles = ["strings.xml","more_strings.xml"]
-            srcFolders = ["src${File.separator}main", "src${File.separator}other_variant_source"]
+            srcFolders = ["src/main", "src/other_variant_source"]
         }
         library {
-            srcFolders = ['src${File.separator}other_folder${File.separator}main']
+            srcFolders = ['src/other_folder/main']
         }
     }
 }
