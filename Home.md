@@ -22,6 +22,8 @@
 
 #### [Migrations](https://github.com/StringCare/AndroidLibrary/wiki/Migrations)
 
+#### [Tasks](https://github.com/StringCare/AndroidLibrary/wiki/Tasks)
+
 #### [Resource Tips](https://github.com/StringCare/AndroidLibrary/wiki/Resource-Tips)
 
 <p align="center"><img width="40%" vspace="20" src="https://raw.githubusercontent.com/efraespada/AndroidStringObfuscator/develop/sample.png"> <img width="40%" vspace="20" src="https://raw.githubusercontent.com/efraespada/AndroidStringObfuscator/develop/sample2.png"></p>
