@@ -4,11 +4,11 @@ StringCare can retrieve some reports for solving possible errors or wrong config
 The `stringcarePreview` task shows what files the plugin will obfuscate. In the project's root-level folder:
 - macOS
 ```bash
-./gradlew stringcarePreview
+$ ./gradlew stringcarePreview
 ```
 - Windows
 ```bash
-gradlew.bat stringcarePreview
+$ gradlew.bat stringcarePreview
 ```
 ```text
 > Task :stringcarePreview
@@ -93,11 +93,11 @@ BUILD SUCCESSFUL in 0s
 The `stringcareTestObfuscate{$variant}` task tests the obfuscation process for the given variant. In the project's root-level folder:
 - macOS
 ```bash
-./gradlew stringcareTestObfuscateDebug
+$ ./gradlew stringcareTestObfuscateDebug
 ```
 - Windows
 ```bash
-gradlew.bat stringcareTestObfuscateDebug
+$ gradlew.bat stringcareTestObfuscateDebug
 ```
 ```text
 > Task :stringcareTestObfuscateDebug
