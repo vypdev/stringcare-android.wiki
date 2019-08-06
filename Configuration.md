@@ -58,3 +58,111 @@ stringcare {
     debug true
 }
 ```
+### Dynamic Application Ids
+By default, it uses the default `applicationId` defined in the main module; any other `applicationId` configuration must be defined in SC.
+
+#### BuildVariant Usage
+```groovy
+android {
+    defaultConfig {
+        applicationId "com.watermelon.app"
+    }
+    flavorDimensions "type"
+    buildTypes {
+        release {
+            applicationIdSuffix ".release"
+        }
+        debug {
+            applicationIdSuffix ".debug"
+        }
+    }
+    productFlavors {
+        prod {
+            dimension "type"
+        }
+        dev {
+            dimension "type"
+            applicationIdSuffix ".dev"
+        }
+    }
+}
+```
+```groovy
+apply plugin: StringCare
+stringcare {
+    variants {
+        prodDebug {
+            applicationId = "com.watermelon.app.debug"
+        }
+        prodRelease {
+            applicationId = "com.watermelon.app.release"
+        }
+        devDebug {
+            applicationId = "com.watermelon.app.dev.debug"
+        }
+        devRelease {
+            applicationId = "com.watermelon.app.dev.release"
+        }
+    }
+}
+```
+#### Flavor Usage
+```groovy
+android {
+    defaultConfig {
+        applicationId "com.watermelon.app"
+    }
+    flavorDimensions "type"
+    productFlavors {
+        prod {
+            dimension "type"
+        }
+        dev {
+            dimension "type"
+            applicationIdSuffix ".dev"
+        }
+    }
+}
+```
+```groovy
+apply plugin: StringCare
+stringcare {
+    variants {
+        prod {
+            applicationId = "com.watermelon.app"
+        }
+        dev {
+            applicationId = "com.watermelon.app.dev"
+        }
+    }
+}
+```
+#### BuildType Usage
+```groovy
+android {
+    defaultConfig {
+        applicationId "com.watermelon.app"
+    }
+    buildTypes {
+        release {
+            applicationIdSuffix ".release"
+        }
+        debug {
+            applicationIdSuffix ".debug"
+        }
+    }
+}
+```
+```groovy
+apply plugin: StringCare
+stringcare {
+    variants {
+        debug {
+            applicationId = "com.watermelon.app.debug"
+        }
+        release {
+            applicationId = "com.watermelon.app.release"
+        }
+    }
+}
+```
