@@ -1,7 +1,7 @@
 ### Plugin
 Plugin for Android Studio which looks for string resources for obfuscating at compilation time. Works globally in the project.
 
-If you are using variants, It's recommended to check out the [configuration page](https://github.com/StringCare/GradlePlugin/wiki/Plugin-Obfuscation) for reading multiple directories, default configuration could be insufficient.
+If you are using variants, It's recommended to check out the [configuration page](https://github.com/StringCare/GradlePlugin/wiki/Plugin-Obfuscation) for reading multiple directories or using different `applicationIds`, default configuration could be insufficient.
 
 Add these lines in the build file in the project's root-level:
 ```groovy
