@@ -44,7 +44,6 @@ protected void onCreate(Bundle savedInstanceState) {
     SC.init(getApplicationContext());
 }
 ```
-Kotlin implementation allows not to have a `Context` instance, avoiding possible `memory leaks`:
 ```kotlin
 override fun onCreate(savedInstanceState: Bundle?) {
     super.onCreate(savedInstanceState)
