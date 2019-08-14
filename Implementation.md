@@ -6,13 +6,13 @@ If you are using variants, It's recommended to check out the [configuration page
 Add these lines in the build file in the project's root-level:
 ```groovy
 buildscript {
-    ext.stringcare_version = '3.2'
+    ext.stringcare_version = '3.3'
     repositories {
         jcenter()
     }
     dependencies {
         classpath "com.stringcare:plugin:$stringcare_version"
-        classpath "com.android.tools.build:gradle:3.4.1"
+        classpath "com.android.tools.build:gradle:3.4.2"
     }
 }
 
