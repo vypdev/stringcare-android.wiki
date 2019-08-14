@@ -27,6 +27,11 @@ Use the `reveal(int id)` static method to expose obfuscated strings on code:
 String hello = SC.reveal(R.string.hello); // Hello there
 String pattern = SC.reveal(R.string.pattern, "hi", 3); // hi (3) 
 ```
+With Kotlin functions:
+```kotlin
+val hello = R.string.hello.reveal() // Hello there
+val pattern = R.string.pattern.reveal("hi", 3); // hi (3) 
+```
 You can also expose strings directly on layout:
  ```xml
 <com.stringcare.library.SCTextView
@@ -37,13 +42,15 @@ You can also expose strings directly on layout:
 ```
 > Credits to [@Narvelan](https://github.com/Narvelan)
 ### Programmatically Obfuscation
-StringCare can be used for obfuscating data programmatically:
+StringCare can be used for obfuscating data programmatically and read the original string where you want:
 ```java
-String obfuscated = SC.obfuscate(string_var);
-```
-And read the original string where you want:
-```java
+String obfuscated = SC.obfuscate("hello there");
 String original = SC.reveal(obfuscated);
+```
+With Kotlin:
+```kotlin
+val obfuscated = "hello there".obfuscate();
+val original = obfuscated.reveal()
 ```
 ### Attributes
 
@@ -93,7 +100,11 @@ For printing directy on layout:
 For use on code:
 ```java
 // SC.reveal(int resId, boolean androidTreatment)
-SC.reveal(R.string. hello_world_c, false);
+String value = SC.reveal(R.string.hello_world_c, false);
+```
+For use with Kotlin:
+```kotlin
+val value = R.string.hello_world_c.reveal(false)
 ```
 ### Java Sample
 ```java
