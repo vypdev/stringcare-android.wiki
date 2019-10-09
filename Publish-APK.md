@@ -8,7 +8,7 @@
 
 The **upload key is not valid** for StringCare.
 
-## Needed key
+## Option A: Using the signing key
 Due to StringCare needs the final fingerprint, you must **sign your APK with the signing key**, not the upload key, which is more commonly used.
 
 <p align="center"><img width="80%" vspace="10" src="https://developer.android.com/studio/images/publish/appsigning_selfmanagediagram_2x.png"></p>
@@ -18,3 +18,17 @@ When the upload key is used, Google resigns the APK with the signing key before 
 <p align="center"><img width="80%" vspace="10" src="https://developer.android.com/studio/images/publish/appsigning_googleplayappsigningdiagram_2x.png"></p>
 
 More information can be found in the Android Developers section [Manage your own key and keystore](https://developer.android.com/studio/publish/app-signing#opt-out).
+
+## Option B: Defining the signing key
+You can define the SHA1 fingerprint used by Google for resigning your APK.
+```groovy
+apply plugin: StringCare
+stringcare {
+    variants {
+        prodRelease {
+            applicationId = "com.watermelon.app.release"
+            mockedFingerprint = "A0:EA:C0:43:23:66:9B:C9:6B:A8:50:47:F5:18:B3:A3:52:C9:A4:3E"
+        }
+    }
+}
+```
