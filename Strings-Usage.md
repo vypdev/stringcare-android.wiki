@@ -36,9 +36,9 @@ You can also expose strings directly on layout:
  ```xml
 <com.stringcare.library.SCTextView
      android:text="@string/hello"
-     app:html="false"
+     app:htmlSupport="false"
      app:androidTreatment="true"
-     app:visible="false"/>
+     app:reveal="false"/>
 ```
 > Credits to [@Narvelan](https://github.com/Narvelan)
 ### Programmatically Obfuscation
@@ -64,8 +64,8 @@ For printing directy on layout:
 ```xml
 <com.stringcare.library.SCTextView
      android:text="@string/hello"
-     app:html="true"
-     app:visible="true"/>
+     app:htmlSupport="true"
+     app:reveal="true"/>
 ```
 #### androidTreatment
 The `androidTreatment` attribute allows to configure the way you process strings. By default, StringCare process string resources like the Android system.
@@ -95,7 +95,7 @@ For printing directy on layout:
 <com.stringcare.library.SCTextView
      android:text="@string/hello_world_c"
      app:androidTreatment="false"
-     app:visible="true"/>
+     app:reveal="true"/>
 ```
 For use on code:
 ```java
@@ -123,12 +123,12 @@ final SCTextView tvAuto = findViewById(R.id.auto_tv);
 findViewById(R.id.btn_change).setOnClickListener(v -> {
    // button logic
    if (tvAuto.isHtmlEnabled()) {
-       tvAuto.htmlEnabled(!tvAuto.isHtmlEnabled());
-   } else if (tvAuto.isVisible()){
-       tvAuto.visible(!tvAuto.isVisible());
-   } else if (!tvAuto.isVisible()){
-       tvAuto.visible(!tvAuto.isVisible());
-       tvAuto.htmlEnabled(!tvAuto.isHtmlEnabled());
+       tvAuto.setHtmlSupport(!tvAuto.isHtmlEnabled());
+   } else if (tvAuto.isRevealingValue()){
+       tvAuto.setRevealed(!tvAuto.isRevealingValue());
+   } else if (!tvAuto.isRevealingValue()){
+       tvAuto.setRevealed(!tvAuto.isRevealingValue());
+       tvAuto.setHtmlSupport(!tvAuto.isHtmlEnabled());
    }
 });
 
