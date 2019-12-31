@@ -36,9 +36,7 @@ You can also expose strings directly on layout:
  ```xml
 <com.stringcare.library.SCTextView
      android:text="@string/hello"
-     app:htmlSupport="false"
-     app:androidTreatment="true"
-     app:reveal="false"/>
+     app:reveal="true"/>
 ```
 > Credits to [@Narvelan](https://github.com/Narvelan)
 ### Programmatically Obfuscation
@@ -94,7 +92,7 @@ For printing directy on layout:
 ```xml
 <com.stringcare.library.SCTextView
      android:text="@string/hello_world_c"
-     app:androidTreatment="false"
+     app:androidTreatment="true"
      app:reveal="true"/>
 ```
 For use on code:
