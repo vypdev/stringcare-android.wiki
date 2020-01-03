@@ -22,13 +22,10 @@ More information can be found in the Android Developers section [Manage your own
 ## Option B: Defining the signing key
 You can define the SHA1 fingerprint used by Google for resigning your APK.
 ```groovy
+apply plugin: 'com.android.application'
 apply plugin: StringCare
+
 stringcare {
-    variants {
-        prodRelease {
-            applicationId = "com.watermelon.app.release"
-            mockedFingerprint = "A0:EA:C0:43:23:66:9B:C9:6B:A8:50:47:F5:18:B3:A3:52:C9:A4:3E"
-        }
-    }
+    mockedFingerprint = "A0:EA:C0:43:23:66:9B:C9:6B:A8:50:47:F5:18:B3:A3:52:C9:A4:3E"
 }
 ```
