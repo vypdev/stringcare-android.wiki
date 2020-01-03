@@ -7,7 +7,7 @@ stringcare {
     debug false
     assetsFiles = ["*.json"]
     stringFiles = ['strings.xml']
-    srcFolders = ['src/main']
+    srcFolders = ['src/main', 'src/other_variant_source']
 }
 
 android {
