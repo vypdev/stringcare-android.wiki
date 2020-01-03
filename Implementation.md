@@ -1,37 +1,57 @@
-### Plugin
+### v4.x
 Plugin for Android Studio which looks for string resources for obfuscating at compilation time. Works globally in the project.
 
-If you are using variants, It's recommended to check out the [configuration page](https://github.com/StringCare/GradlePlugin/wiki/Plugin-Obfuscation) for reading multiple directories or using different `applicationIds`, default configuration could be insufficient.
-
-Add these lines in the build file in the project's root-level:
+In the project's root-level:
 ```groovy
 buildscript {
-    ext.stringcare_version = '3.6.3'
+
+    ext.stringcare_version = '4.0.0'
+
     repositories {
         jcenter()
+        google()
+        mavenCentral()
+        maven {
+            url "https://plugins.gradle.org/m2/"
+        }
     }
+
     dependencies {
         classpath "com.stringcare:plugin:$stringcare_version"
-        classpath "com.android.tools.build:gradle:3.5.3"
+        classpath 'com.android.tools.build:gradle:3.5.3'
     }
 }
-
-apply plugin: StringCare
 ```
-### Library
-The library reveals the obfuscated string resources previously by the plugin. Add this line in the build file of any module where you want to reveal obfuscated strings:
 ```groovy
+apply plugin: 'com.android.application'
+apply plugin: StringCare
+
+// default config
+stringcare {
+    debug false
+    assetsFiles = ["*.json"]
+    stringFiles = ['strings.xml']
+    srcFolders = ['src/main']
+}
+
 android {
+    // any config
+
     compileOptions {
         sourceCompatibility 1.8
         targetCompatibility 1.8
     }
 } 
- 
+
 dependencies {
+
+    // The library reveals the obfuscated string resources generated
+    // by the plugin and obfuscates and reveals strings at runtime:
     implementation "com.stringcare:library:$stringcare_version"
 }
+
 ```
+
 > The plugin must work with the same version of the library.
 
 #### Setup in code
