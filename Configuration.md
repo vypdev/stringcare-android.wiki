@@ -21,6 +21,7 @@ android {
 ```groovy
 apply plugin: 'com.android.application'
 apply plugin: StringCare
+
 stringcare {
     debug true
 }
