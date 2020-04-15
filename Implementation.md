@@ -1,5 +1,5 @@
-### v4.x
-Plugin for Android Studio which looks for string resources for obfuscating at compilation time. Works globally in the project.
+### Plugin setup
+The plugin looks for string resources for obfuscating at compilation time. Works globally in the project.
 
 In the project's root-level:
 ```groovy
@@ -22,6 +22,7 @@ buildscript {
     }
 }
 ```
+In `app` module:
 ```groovy
 apply plugin: 'com.android.application'
 apply plugin: StringCare
@@ -69,15 +70,4 @@ override fun onCreate(savedInstanceState: Bundle?) {
     super.onCreate(savedInstanceState)
     SC.init { applicationContext }
 }
-```
-
-#### Additional tips
-Android Studio can produce some compile errors If your release `keystore` is not defined. Run this on the Android Studio terminal:
-```bash
-Windows
-gradlew.bat clean buildDebug -i
-```
-```bash
-macOS
-./gradlew clean buildDebug -i
 ```
