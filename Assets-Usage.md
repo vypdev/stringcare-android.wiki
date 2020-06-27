@@ -2,22 +2,20 @@ Obfuscate any asset file you want.
 
 Select the files:
 ```groovy
+apply plugin: 'com.android.application'
+apply plugin: StringCare
+
 stringcare {
-    modules {
-        app {
-            assetsFiles = ["test_a.json", "raw/cipher"]
-        }
-    }
+    assetsFiles = ["test_a.json", "raw/cipher"]
 }
 ```
 Or select a group of files:
 ```groovy
+apply plugin: 'com.android.application'
+apply plugin: StringCare
+
 stringcare {
-    modules {
-        app {
-            assetsFiles = ["*.json"]
-        }
-    }
+    assetsFiles = ["*.json"]
 }
 ```
 ### App Usage
