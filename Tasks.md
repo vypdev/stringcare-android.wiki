@@ -90,7 +90,7 @@ BUILD SUCCESSFUL in 0s
 ```
 
 ### Test Obfuscation Task
-The `stringcareTestObfuscate` task tests the obfuscation process for the given variant. In the project's root-level folder:
+The `stringcareTestObfuscate` task tests the obfuscation process. In the project's root-level folder:
 - macOS
 ```bash
 $ ./gradlew stringcareTestObfuscate
