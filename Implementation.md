@@ -1,3 +1,8 @@
+### Gradle support
+Some Gradle `6.x` versions don't work properly. Set `v6.4.1` in your `gradle-wrapper.properties`:
+```
+distributionUrl=https\://services.gradle.org/distributions/gradle-6.4.1-all.zip
+```
 ### Plugin setup
 The plugin looks for string resources for obfuscating at compilation time. Works globally in the project.
 
@@ -5,7 +10,7 @@ In the project's root-level:
 ```groovy
 buildscript {
 
-    ext.stringcare_version = '4.0.0'
+    ext.stringcare_version = '4.0.1'
 
     repositories {
         jcenter()
@@ -18,7 +23,7 @@ buildscript {
 
     dependencies {
         classpath "com.stringcare:plugin:$stringcare_version"
-        classpath 'com.android.tools.build:gradle:3.5.3'
+        classpath 'com.android.tools.build:gradle:4.0.1'
     }
 }
 ```
