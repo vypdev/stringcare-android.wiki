@@ -1,12 +1,21 @@
 Obfuscate any asset file you want.
 
+Before start, you'll need to configure the extensions not to be compressed:
+```groovy
+android {
+  aaptOptions {
+    noCompress "json"
+  }
+}
+```
+
 Select the files:
 ```groovy
 apply plugin: 'com.android.application'
 apply plugin: StringCare
 
 stringcare {
-    assetsFiles = ["test_a.json", "raw/cipher"]
+    assetsFiles = ["test_a.json", "raw/cipher.txt"]
 }
 ```
 Or select a group of files:
