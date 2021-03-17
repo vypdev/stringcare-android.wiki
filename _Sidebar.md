@@ -1,5 +1,7 @@
 #### [Home](https://github.com/StringCare/AndroidLibrary/wiki)
 
+#### [Flutter Support](https://github.com/StringCare/stringcare)
+
 #### [What Is StringCare](https://github.com/StringCare/AndroidLibrary/wiki/What-is-StringCare)
 
 #### [Implementation](https://github.com/StringCare/AndroidLibrary/wiki/Implementation)
