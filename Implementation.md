@@ -10,20 +10,16 @@ In the project's root-level:
 ```groovy
 buildscript {
 
-    ext.stringcare_version = '4.0.1'
+    ext.stringcare_version = '4.2.1'
 
     repositories {
-        jcenter()
         google()
         mavenCentral()
-        maven {
-            url "https://plugins.gradle.org/m2/"
-        }
     }
 
     dependencies {
-        classpath "com.stringcare:plugin:$stringcare_version"
-        classpath 'com.android.tools.build:gradle:4.0.1'
+        classpath "io.github.stringcare:plugin:$stringcare_version"
+        classpath 'com.android.tools.build:gradle:4.2.1'
     }
 }
 ```
@@ -53,7 +49,7 @@ android {
 } 
 
 dependencies {
-    implementation "com.stringcare:library:$stringcare_version"
+    implementation "io.github.stringcare:library:$stringcare_version"
 }
 
 ```
