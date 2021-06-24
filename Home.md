@@ -1,4 +1,4 @@
-[![version][badge]][link]
+[![Maven Central](https://img.shields.io/maven-central/v/io.github.stringcare/library.svg?label=Maven%20Central)](https://search.maven.org/search?q=g:%22io.github.stringcare%22)
 
 <p align="center"><img width="10%" vspace="10" src="https://github.com/StringCare/AndroidLibrary/raw/develop/app/src/main/res/mipmap-xxxhdpi/ic_launcher_round.png"></p>
 
@@ -33,7 +33,3 @@
 
 
 <p align="center"><img width="10%" vspace="20" src="https://github.com/StringCare/AndroidLibrary/raw/develop/white.png"></p>
-
-
-[link]: https://github.com/StringCare/AndroidLibrary
-[badge]: https://img.shields.io/bintray/v/efff/maven/StringCareAndroidPlugin.svg
