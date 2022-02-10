@@ -1,6 +1,7 @@
 Obfuscate any asset file you want.
 
-Before start, you'll need to configure the extensions not to be compressed:
+Before starting, you'll need to configure the extensions not to be compressed. Don't forget to delete the app from your device first, otherwise, `aaptOptions` won't work:
+
 ```groovy
 android {
   aaptOptions {
